@@ -1,9 +1,9 @@
 ---
 title: Con el voto 19 como dato saliente, Mercedes dejó atrás la discusión legislativa y aseguró su 2027
-date: 2026-12-21T09:18:00
+date: 2026-12-21T09:25:00
 categoria: actualidad-local
-thumbnail_original: /assets/img/WhatsApp Image 2026-12-21 at 9.20.36 AM.jpeg
-thumbnail_tapa: /assets/img/pasted-image-1797855748831.png
+thumbnail_original: /assets/img/WhatsApp Image 2026-12-21 at 9.26.09 AM.jpeg
+thumbnail_tapa: /assets/img/WhatsApp Image 2026-12-21 at 9.26.09 AM.jpeg
 thumbnail: /assets/img/pasted-image-1797855776079.png
 pin: true
 orden: 1
