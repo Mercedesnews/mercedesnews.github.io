@@ -8,7 +8,7 @@ categoria: opinion
 thumbnail_original: /assets/img/o_1791170792.jpg
 thumbnail_tapa: /assets/img/pasted-image-1791212422584.png
 thumbnail: /assets/img/pasted-image-1791212453239.png
-pin: true
+pin: false
 orden: 1
 ---
 
