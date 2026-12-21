@@ -3,7 +3,7 @@ title: |-
   Reconocimientos, medallas y un brindis por lo que viene
 
   Con reconocimientos a entidades locales y a los deportistas de los Juegos Bonaerenses, la comunidad mercedina despidió el año en Plaza San Martín junto al intendente Ustarroz.
-date: 2026-12-21T09:37:00
+date: 2026-12-21T10:10:00
 categoria: actualidad-local
 thumbnail_original: /assets/img/WhatsApp Image 2026-12-20 at 11.32.35 AM.jpeg
 thumbnail_tapa: /assets/img/pasted-image-1797856719486.png
